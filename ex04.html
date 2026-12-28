@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 4</title>
+  <style>
+    .a p:first-of-type { color: red; }
+    .a p:last-of-type { color: purple; }
+    .a p:nth-of-type(2) { text-decoration: underline; }
+    .a p:nth-last-of-type(2) { font-style: italic; }
+    p:only-of-type { background-color: lightblue; }
+    .a :not(p) { background-color: #ffeb99; }
+  </style>
+</head>
+<body>
+  <div class="a">
+    <h3>Filières</h3>
+    <p>Développement Digital</p>
+    <span>Nouveau</span>
+    <p>Infrastructure Digitale</p>
+    <p>Gestion des entreprises</p>
+    <span>Places limitées</span>
+  </div>
+  <div class="b">
+    <p>Une seule annonce</p>
+    <span>Info</span>
+  </div>
+</body>
+</html>

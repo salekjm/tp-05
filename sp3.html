@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Situation 3</title>
+  <style>
+    a:link { color: #0b6fbf; }
+    a:visited { color: #7d3c98; }
+    a:hover { color: #e67e22; text-decoration: underline; }
+    a:active { color: #c0392b; }
+    input:focus { outline: 3px solid #00B0F0; background-color: #f0f9ff; }
+    div { padding: 10px; margin-top: 10px; border: 1px solid #ccc; width: 420px; }
+    div:hover { background-color: #f4f6f7; }
+    div:target { background-color: #fef9e7; border: 2px solid #d68910; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Alertes routières</h1>
+  <a href="#nord">Axe nord</a><br>
+  <a href="#sud">Axe sud</a><br>
+  <a href="https://example.com/meteo">Météo</a><br>
+  <input type="text" placeholder="Votre commune">
+  <div id="nord">Axe nord circulation normale</div>
+  <div id="sud">Axe sud route coupée</div>
+</body>
+</html>

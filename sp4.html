@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Situation 4</title>
+  <style>
+    :root { --charte: #0b6fbf; --accent: #1e8449; }
+    h1, h3 { color: var(--charte); }
+    p:first-of-type::first-letter { font-size: 2.2em; color: var(--accent); font-weight: bold; }
+    p:lang(ar) { direction: rtl; color: var(--accent); font-size: 20px; }
+    h3::before { content: "▸ "; color: var(--accent); }
+    a::after { content: " (formulaire de contact)"; color: #555; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>Guide de l'étudiant</h1>
+  <p>Étudier à l'université demande une bonne organisation dès le premier jour inscription, logement, transport et bourse.</p>
+  <h3>Logement</h3>
+  <p lang="ar">الحي الجامعي</p>
+  <h3>Bourse</h3>
+  <p lang="ar">المنحة الدراسية</p>
+  <a href="contact.html">Contact</a>
+</body>
+</html>

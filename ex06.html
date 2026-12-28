@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 6</title>
+  <style>
+    :root { --primary-color: #0070C0; }
+    h2, span { color: var(--primary-color); }
+    .texte { width: 420px; }
+    .texte::first-letter { font-size: 2em; color: red; }
+    .texte::first-line { font-weight: bold; }
+    p:lang(it) { font-style: italic; }
+    .note::before { content: "Avant - "; color: green; }
+    .note::after { content: " - Après"; color: purple; }
+  </style>
+</head>
+<body>
+  <h2>Vie étudiante</h2>
+  <p class="texte">Étudier loin de sa famille demande une bonne organisation logement, transport et bourse doivent être préparés plusieurs semaines avant la rentrée.</p>
+  <p lang="it">Ciao</p>
+  <p lang="fr">Bonjour</p>
+  <p class="note">Déposer le dossier</p>
+  <span>Texte avec la couleur racine</span>
+</body>
+</html>

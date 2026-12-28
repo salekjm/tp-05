@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Situation 1</title>
+  <style>
+    input:required { border: 2px solid #e74c3c; }
+    input:read-only { background-color: #ececec; }
+    input:disabled { background-color: #f8d7da; color: #666; }
+    input:valid { background-color: #eafaf1; }
+    input:invalid { border: 2px solid #c0392b; }
+    input:out-of-range { background-color: #fadbd8; color: #922b21; font-weight: bold; outline: 2px solid #c0392b; }
+    input[type="checkbox"]:checked { outline: 3px solid #e67e22; }
+  </style>
+</head>
+<body>
+  <h1>Demande de rendez-vous</h1>
+  <p>Dossier: <input type="text" value="D-07" readonly></p>
+  <p>Nom: <input type="text" required></p>
+  <p>Âge: <input type="number" min="0" max="120"></p>
+  <p>Email: <input type="email"></p>
+  <p>Médecin: <input type="text" value="Non affecté" disabled></p>
+  <p><input type="checkbox"> Cas urgent</p>
+</body>
+</html>

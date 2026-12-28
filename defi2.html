@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Défi 2</title>
+  <style>
+    div p { width: 420px; }
+    div p:first-of-type { background-color: #0b6fbf; color: white; }
+    div p:nth-of-type(2), div p:nth-of-type(4) { background-color: #e6f2ff; }
+    div p:nth-last-of-type(2) { color: #e74c3c; font-weight: bold; }
+    div p:empty { border: 2px solid orange; min-height: 20px; }
+    div :not(p) { color: #1e8449; font-style: italic; }
+  </style>
+</head>
+<body>
+  <div>
+    <h3>Coupures prévues</h3>
+    <p>Asrir - lundi</p>
+    <p>Fask - mardi</p>
+    <p>Taghjijt - mercredi</p>
+    <p>Tighmert - jeudi</p>
+    <p>Ifrane - vendredi</p>
+    <p></p>
+    <span>Source: commune</span>
+  </div>
+</body>
+</html>
